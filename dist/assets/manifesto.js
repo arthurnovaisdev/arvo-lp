@@ -1,6 +1,8 @@
 (() => {
   'use strict';
   const root = document.documentElement;
+  const launchNote = document.querySelector('.launch-note');
+  if (launchNote && Date.now() >= Date.parse(launchNote.dataset.launch)) launchNote.remove();
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const toggle = document.querySelector('.motion-toggle');
   const ecosystem = document.querySelector('.ecosystem');

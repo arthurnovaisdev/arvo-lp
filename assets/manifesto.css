@@ -1905,3 +1905,25 @@ footer>a:hover {
   }
   
 }
+.launch-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 26px;
+  padding: 7px 14px;
+  border: 1px solid #44513e;
+  border-radius: 30px;
+  color: #bfcbb8;
+  font-size: 12px;
+  letter-spacing: .02em;
+  
+}
+.launch-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px #c5d19a26;
+  animation: signal 3s ease-in-out infinite;
+  
+}

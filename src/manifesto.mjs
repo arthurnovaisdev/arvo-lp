@@ -48,7 +48,7 @@ export function renderManifesto() {
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-grid wrap">
         <div class="hero-copy">
-          <p class="eyebrow entrance">Estúdio de negócios</p>
+          <p class="launch-note entrance" data-launch="2027-01-17T00:00:00-03:00"><span class="launch-dot" aria-hidden="true"></span>Lançamento em 17 de janeiro de 2027</p><p class="eyebrow entrance">Estúdio de negócios</p>
           <h1 id="hero-title"><span class="title-line">Estratégia</span><span class="title-line">para lançar.</span><span class="title-line accent">Estrutura</span><span class="title-line accent">para crescer.</span></h1>
           <p class="hero-lead entrance">Estruturamos sua oferta, organizamos suas vendas e construímos a operação digital do seu negócio.</p>
           <div class="hero-actions entrance"><a class="action" href="#solucoes">Conhecer as soluções<span aria-hidden="true">${icon('down')}</span></a><a class="quiet-link" href="${whatsapp}" target="_blank" rel="noopener noreferrer">Conversar com a ARVO <span aria-hidden="true">${icon()}</span></a></div>
