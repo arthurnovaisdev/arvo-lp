@@ -4,9 +4,8 @@ const whatsappNumber = '5577981147635';
 export const wa = message => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
 export const messages = {
-  geral: 'Olá, ARVO. Vim pela página de serviços e gostaria de conversar sobre meu negócio.',
-  outro: 'Olá, ARVO. Tenho outra demanda e gostaria de saber qual frente pode me atender.',
-  equipe: 'Olá, ARVO. Vi as frentes de trabalho e gostaria de entender quem pode conduzir meu projeto.',
+  geral: 'Olá, ARVO. Vim pela página de soluções e gostaria de conversar sobre meu negócio.',
+  outros: 'Olá, ARVO. Gostaria de entender qual frente pode me ajudar com meu projeto.',
 };
 
 export const whatsapp = wa(messages.geral);
@@ -14,31 +13,32 @@ export const whatsapp = wa(messages.geral);
 export const fronts = [
   {
     id: 'diagnostico', title: 'Diagnóstico', front: 'Strategy',
-    summary: '“Preciso decidir por onde começar.”',
-    items: ['Análise dos materiais do negócio', 'Reunião sobre o principal desafio', 'Plano de 30 dias com três prioridades, responsáveis e indicadores'],
+    summary: 'Decidir por onde começar.',
+    items: ['Plano de 30 dias', 'Três prioridades', 'Responsáveis e indicadores'],
     cta: 'Conversar sobre diagnóstico',
-    message: 'Olá, ARVO. Tenho algumas prioridades no meu negócio e quero conversar sobre o Diagnóstico.',
+    message: 'Olá, ARVO. Quero conversar sobre o Diagnóstico e entender o que priorizar no meu negócio.',
   },
   {
     id: 'oferta', title: 'Oferta', front: 'Growth',
-    summary: '“Quero ter uma oferta pronta para apresentar.”',
-    items: ['Público e pacote', 'Preço e argumentos de venda', 'Apresentação editável para usar com o próximo comprador'],
+    summary: 'Estruturar o que você vende.',
+    items: ['Público e pacote', 'Preço e argumentos de venda', 'Apresentação comercial editável'],
     cta: 'Estruturar minha oferta',
     message: 'Olá, ARVO. Quero estruturar minha oferta e preparar uma apresentação para meus clientes.',
   },
   {
     id: 'digital', title: 'Digital', front: 'Labs',
-    summary: '“Preciso de uma página para captar contatos.”',
-    items: ['Landing page com texto a partir do briefing', 'Versão para celular, WhatsApp ou formulário', 'Medição de cliques e uma revisão'],
+    summary: 'Apresentar sua oferta e captar contatos.',
+    items: ['Landing page responsiva', 'WhatsApp ou formulário', 'Medição de cliques e uma revisão'],
     cta: 'Planejar minha página',
     message: 'Olá, ARVO. Quero conversar sobre uma landing page para apresentar minha oferta e receber contatos.',
   },
 ];
 
 export const steps = [
-  { label: 'Conversar', title: 'Conversa inicial', text: 'Você conta o que precisa ter pronto. Indicamos a frente adequada.' },
-  { label: 'Propor', title: 'Proposta', text: 'Você recebe as entregas previstas, o nome do responsável, o prazo e o investimento.' },
-  { label: 'Executar', title: 'Execução', text: 'O fundador responsável conduz o projeto, apresenta as entregas e combina com você os pontos de revisão.' },
+  { label: 'Conversar', title: 'Conversa inicial', text: 'Entendemos o seu desafio e indicamos a frente adequada.' },
+  { label: 'Propor', title: 'Proposta', text: 'Você recebe os entregáveis, o responsável, o prazo, o investimento e as revisões previstas.' },
+  { label: 'Executar', title: 'Execução', text: 'O fundador responsável conduz o projeto, com as validações combinadas com você.' },
+  { label: 'Entregar', title: 'Apresentação e aceite', text: 'Apresentamos as entregas e concluímos o projeto com o seu aceite.' },
 ];
 
 export const founders = [
@@ -48,10 +48,9 @@ export const founders = [
 ];
 
 export const questions = [
-  ['Posso contratar só uma frente?', 'Sim. Você pode contratar uma entrega específica ou combinar serviços em uma proposta.'],
-  ['Preciso começar pelo Diagnóstico?', 'Você pode conversar diretamente sobre Oferta ou Digital.'],
-  ['Como saberei prazo e investimento?', 'A proposta identifica o responsável, os materiais necessários, o prazo, o investimento e os pontos de revisão.'],
-  ['Preciso ter um negócio em operação?', 'Você pode iniciar a conversa com uma ideia ou um negócio em operação. Conte o que quer construir ou melhorar e em que fase está. Se a conversa avançar, indicamos os materiais necessários para começar.'],
+  ['A ARVO atende projetos na fase de ideia?', 'Sim. Você pode iniciar a conversa com uma ideia ou com um negócio em operação. Conte o que quer construir ou melhorar e em que fase está.'],
+  ['Posso contratar uma frente diretamente?', 'Sim. Você pode conversar diretamente sobre Oferta ou Digital, sem começar pelo Diagnóstico, ou combinar serviços em uma proposta.'],
+  ['Como são definidos prazo e investimento?', 'Depois da conversa inicial, a proposta identifica o responsável, as entregas, os materiais necessários, o prazo, o investimento e os pontos de revisão.'],
   ['Quem toma as decisões e cuida da gestão financeira?', 'As decisões sobre sua marca e a gestão financeira seguem com você. A ARVO orienta as decisões de negócio e executa as atividades contratadas.'],
   ['Como funcionam suporte, cancelamento e reembolso?', 'A proposta e o contrato informam as condições de suporte, cancelamento e reembolso.'],
 ];
