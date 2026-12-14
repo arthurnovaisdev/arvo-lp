@@ -1604,3 +1604,114 @@ footer>a:hover {
   }
   
 }
+.service h3 .service-front {
+  color: #7a8f73;
+  font-size: .62em;
+  letter-spacing: 0;
+  
+}
+.services-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 25px;
+  
+}
+.services-foot .scope-note {
+  margin-top: 0;
+  
+}
+.other-link {
+  justify-content: flex-start;
+  
+}
+.founders {
+  margin-top: 10px;
+  
+}
+.founder {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.5fr);
+  gap: 80px;
+  padding-block: 38px;
+  border-bottom: 1px solid #89a16d44;
+  
+}
+.founder h3 {
+  font-size: clamp(28px,2.6vw,38px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.03em;
+  
+}
+.statement-section .founder .founder-front {
+  margin-top: 8px;
+  color: #baca96;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  
+}
+.statement-section .founder .founder-bio {
+  margin-top: 0;
+  max-width: 630px;
+  color: #c0cdb6;
+  font-size: 16px;
+  
+}
+.team-link {
+  margin-top: 30px;
+  color: #c0cdb6;
+  
+}
+.footer-links {
+  display: flex;
+  gap: 28px;
+  
+}
+.footer-links a {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  
+}
+.footer-links a:hover {
+  color: var(--accent);
+  
+}
+@media(max-width:760px) {
+  .services-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    
+  }
+  .founder {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding-block: 30px;
+    
+  }
+  .statement-section .founder .founder-bio {
+    font-size: 15px;
+    
+  }
+  
+}
+.service {
+  display: flex;
+  flex-direction: column;
+  
+}
+.service-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  
+}
+.service-content>.service-link {
+  margin-top: auto;
+  
+}
